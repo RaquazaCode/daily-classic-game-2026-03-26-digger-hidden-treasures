@@ -9,3 +9,5 @@ Original prompt: Automation: Daily Classic Game unattended nightly run with mand
 - Implemented required browser hooks: `window.advanceTime(ms)` and `window.render_game_to_text()`.
 - Added deterministic verification helper and updated Playwright capture spec/action payload files.
 - TDD cycle completed for core mechanics: wrote failing tests first, then implemented and fixed edge-case win condition.
+- Verification complete: `pnpm install`, `pnpm test`, `pnpm build`, `pnpm capture` all passed.
+- Playwright artifacts captured in `artifacts/playwright/` with schema-compliant action payload files.
