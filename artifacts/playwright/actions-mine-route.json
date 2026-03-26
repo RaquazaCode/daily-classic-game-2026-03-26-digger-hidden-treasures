@@ -1,0 +1,12 @@
+{
+  "schema": "web_game_playwright_client",
+  "buttons": [
+    "arrow_right",
+    "arrow_right",
+    "arrow_down",
+    "arrow_left"
+  ],
+  "mouse_x": 340,
+  "mouse_y": 340,
+  "frames": 8
+}

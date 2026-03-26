@@ -1,0 +1,66 @@
+{
+  "mode": "paused",
+  "coordinate_system": {
+    "origin": "top-left",
+    "x_direction": "right",
+    "y_direction": "down",
+    "units": "grid_cells"
+  },
+  "player": {
+    "x": 2,
+    "y": 2
+  },
+  "score": 4,
+  "high_score": 4,
+  "tiles_dug": 2,
+  "treasures_found": 0,
+  "visible_treasures": [
+    {
+      "x": 3,
+      "y": 2
+    }
+  ],
+  "hidden_treasures_remaining": 3,
+  "live_enemies": [
+    {
+      "x": 13,
+      "y": 2
+    },
+    {
+      "x": 13,
+      "y": 9
+    }
+  ],
+  "rocks": [
+    {
+      "x": 5,
+      "y": 3,
+      "falling": false
+    },
+    {
+      "x": 10,
+      "y": 4,
+      "falling": false
+    },
+    {
+      "x": 12,
+      "y": 8,
+      "falling": false
+    }
+  ],
+  "rows": [
+    "################",
+    "#  #############",
+    "##PT#########E##",
+    "#####O##########",
+    "##########O#####",
+    "################",
+    "################",
+    "################",
+    "############O###",
+    "#############E##",
+    "################",
+    "################"
+  ],
+  "last_event": "Run paused"
+}
